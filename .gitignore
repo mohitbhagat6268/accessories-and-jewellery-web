@@ -17,7 +17,7 @@ serviceAccountKey.json
 # Private API files (examples - adjust to your actual filenames)
 secret-api.js
 private-api.js
-firebase-config.js
+
 # Logs
 *.log
 
